@@ -1,0 +1,23 @@
+{
+  "issuer_id": "x509_aki:IGEp8MeXPB0ki5ELoevgTj5mAyE",
+  "entity_type": "government",
+  "entity_metadata": {
+    "country": "US",
+    "region": "MS"
+  },
+  "display": {
+    "name": "Mississippi Department of Public Safety"
+  },
+  "trust_scopes": [
+    "government_issued_id"
+  ],
+  "certificates": [
+    {
+      "data": "-----BEGIN CERTIFICATE-----\nMIIDCTCCAo6gAwIBAgIQav/MAoePC98TJ8fh+/ON7TAKBggqhkjOPQQDAzCBgDEL\nMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLU1TMTAwLgYDVQQKDCdNaXNzaXNzaXBw\naSBEZXBhcnRtZW50IG9mIFB1YmxpYyBTYWZldHkxLzAtBgNVBAMMJlVTLU1TIFBS\nT0QgSUFDQSBmb3IgTWlzc2lzc2lwcGkgV2FsbGV0MB4XDTI2MTExOTAwMDAwMFoX\nDTM1MTExODAwMDAwMFowgYAxCzAJBgNVBAYTAlVTMQ4wDAYDVQQIDAVVUy1NUzEw\nMC4GA1UECgwnTWlzc2lzc2lwcGkgRGVwYXJ0bWVudCBvZiBQdWJsaWMgU2FmZXR5\nMS8wLQYDVQQDDCZVUy1NUyBQUk9EIElBQ0EgZm9yIE1pc3Npc3NpcHBpIFdhbGxl\ndDB2MBAGByqGSM49AgEGBSuBBAAiA2IABMvddPfYqlwDOgRpIMmeVXiuqUjJoR03\nJzBJK6ZxnFhpLrp+oWGzR+h57RHdO2cWf2az21yz3PrqoCn+yaERfwukkQwoIgjy\ng8f/P8Dvv8JJwbcaZqoAfUIRLPjeAA/gnKOByjCBxzASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBQgYSnwx5c8HSSLkQuh6+BOPmYDITAOBgNVHQ8BAf8EBAMC\nAQYwYgYDVR0fBFswWTBXoFWgU4ZRaHR0cHM6Ly9tc3dhbGxldC5nb3ZhbGlkYXRl\nLnVzL3B1YmxpYy9pYWNhL3VzLW1zLXByb2QtaWFjYS1taXNzaXNzaXBwaS13YWxs\nZXQuY3JsMB4GA1UdEgQXMBWGE2h0dHBzOi8vZHBzLm1zLmdvdi8wCgYIKoZIzj0E\nAwMDaQAwZgIxAM+DlNQaB+8URhvA77pZJDnNBSifIaunPXrwgJn93LMh4ZKF+PHc\nfpw/MjS007wsowIxANNKPq8TprNjvXlPQlNW32UdhRMpEqTQIOsSA+Ah6EFlE0j8\nSAUp1pXEnNcsnvaudQ==\n-----END CERTIFICATE-----",
+      "format": "pem",
+      "trust_lists": [
+        "aamva_dts"
+      ]
+    }
+  ]
+}
