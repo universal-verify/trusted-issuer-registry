@@ -9,6 +9,23 @@ backfilled.
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-08
+
+Registry and tooling update; no library API or schema changes.
+
+### Added
+
+- Added a Mississippi Department of Public Safety issuer entry from the AAMVA
+  DTS trust list.
+
+### Changed
+
+- Added AAMVA DTS trust-list membership to four existing Arkansas issuer
+  certificates, retaining their UV membership. Updated the affected issuer
+  signatures and registry snapshot.
+- Updated development-only transitive dependencies `cross-spawn` from 7.0.6 to
+  7.1.2 and `terser` from 5.43.1 to 5.51.4.
+
 ## [0.2.4] - 2026-11-20
 
 ### Added
@@ -139,7 +156,8 @@ First supported release of the 0.2.x schema and expanded JavaScript library.
 - Accidentally published before the breaking changes for the 0.2.x release line
   were complete. Deprecated on npm; use 0.2.1 or later.
 
-[Unreleased]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.4...dev
+[Unreleased]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.5...dev
+[0.2.5]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.4...0.2.5
 [0.2.4]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.3...0.2.4
 [0.2.3]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.2...bfba24b371e8de7820d1229ed4e5e715d1946f2b
 [0.2.2]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.1...0.2.2
