@@ -109,11 +109,12 @@
           "data": "-----BEGIN CERTIFICATE-----\nMIIDBTCCAougAwIBAgIUTd8+XDzYqfjdQJEIfOvF25McIP8wCgYIKoZIzj0EAwMw\nfTELMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLUFSMTEwLwYDVQQKDChEZXBhcnRt\nZW50IG9mIEZpbmFuY2UgYW5kIEFkbWluaXN0cmF0aW9uMSswKQYDVQQDDCJVUy1B\nUiBQUk9EIElBQ0EgZm9yIFNBTVNVTkcgV2FsbGV0MB4XDTI1MDQyMzIwMDUyNVoX\nDTM0MDQyMjIwMDUyNVowfTELMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLUFSMTEw\nLwYDVQQKDChEZXBhcnRtZW50IG9mIEZpbmFuY2UgYW5kIEFkbWluaXN0cmF0aW9u\nMSswKQYDVQQDDCJVUy1BUiBQUk9EIElBQ0EgZm9yIFNBTVNVTkcgV2FsbGV0MHYw\nEAYHKoZIzj0CAQYFK4EEACIDYgAEYSF1iQuAnVkz/Ckuz3Uo1gEQyigKhHu2jv5N\nbCpsWx5zS8/hwPebcFSZHOWPp+o/9gWeSw4njr94GgPVSBijIrsueoPLYNoU+paO\naRo1Ni53Hq5+EQBCxn0gMknpjfDPo4HLMIHIMB0GA1UdDgQWBBTz2JBbzmbQKn6P\n4rCTLN7OOlNiGzAOBgNVHQ8BAf8EBAMCAQYwEgYDVR0TAQH/BAgwBgEB/wIBADAy\nBgNVHRIEKzAphidodHRwczovL3d3dy5kZmEuYXJrYW5zYXMuZ292L21vYmlsZS1p\nZC8wTwYDVR0fBEgwRjBEoEKgQIY+aHR0cDovL21kbC5kZmEuYXJrYW5zYXMuZ292\nL3VzLWFyLXByb2QtaWFjYS1zYW1zdW5nLXdhbGxldC5jcmwwCgYIKoZIzj0EAwMD\naAAwZQIwAu/WSlPnsgJSfCFYcaSuWNEQScSN0s11KflsHMheQS4E1JuS1sUVq5xz\nD3gi2xWrAjEA8tqSDef9M42gKxioN7Zs2WXHbe1qo5vY/Xdxgrdv5lxQfAnmbQI0\nkyHzYRvGOHe/\n-----END CERTIFICATE-----",
           "format": "pem",
           "trust_lists": [
-            "uv"
+            "uv",
+            "aamva_dts"
           ]
         }
       ],
-      "signature": "MEYCIQC5+Hszz3L9kWDVT2XQN41CeeBufe9U7YmPk+XBrQ/UEQIhAIW4BcKQyuik0A3UAE/AV8lCAUuXb0yN/vb/FZBQpbnM"
+      "signature": "MEUCIDKc0lKWsbqQ9QAYm6So5x8CZI8e0Q9K/bP3hq4QAaKeAiEA9m3RgkiAvJKMOayfc6RwF87b5u5V5c/PSSZbNurytgg="
     },
     {
       "issuer_id": "x509_aki:9cedbHp8b4fwFwfrgD8GPxt3DuM",
@@ -245,11 +246,12 @@
           "data": "-----BEGIN CERTIFICATE-----\nMIIDAjCCAoigAwIBAgIUEpo6E+FQHFnPtAlKcm1hJaAmxOowCgYIKoZIzj0EAwMw\nfDELMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLUFSMTEwLwYDVQQKDChEZXBhcnRt\nZW50IG9mIEZpbmFuY2UgYW5kIEFkbWluaXN0cmF0aW9uMSowKAYDVQQDDCFVUy1B\nUiBQUk9EIElBQ0EgZm9yIElERU1JQSBXYWxsZXQwHhcNMjUwNDIzMjAwMTA1WhcN\nMzQwNDIyMjAwMTA1WjB8MQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVVMtQVIxMTAv\nBgNVBAoMKERlcGFydG1lbnQgb2YgRmluYW5jZSBhbmQgQWRtaW5pc3RyYXRpb24x\nKjAoBgNVBAMMIVVTLUFSIFBST0QgSUFDQSBmb3IgSURFTUlBIFdhbGxldDB2MBAG\nByqGSM49AgEGBSuBBAAiA2IABDKeA6Rnw+72kClWBnEf+R4aQ8tHooGuxs7e0uL1\nwuZ/bwGJcRAsjy2bkc4BVvDbdBQD1iw4IAVVv/iZtyGCBCDod8vq/6ATQQxAcC/w\nmdOTLyCvS5lpdSQEj38ZGaEmCaOByjCBxzAdBgNVHQ4EFgQUH0O+WYleyh4Az3FA\nvgtbM55qhkgwDgYDVR0PAQH/BAQDAgEGMBIGA1UdEwEB/wQIMAYBAf8CAQAwMgYD\nVR0SBCswKYYnaHR0cHM6Ly93d3cuZGZhLmFya2Fuc2FzLmdvdi9tb2JpbGUtaWQv\nME4GA1UdHwRHMEUwQ6BBoD+GPWh0dHA6Ly9tZGwuZGZhLmFya2Fuc2FzLmdvdi91\ncy1hci1wcm9kLWlhY2EtaWRlbWlhLXdhbGxldC5jcmwwCgYIKoZIzj0EAwMDaAAw\nZQIxALWB6meNuAMdxMZVaxXI5zg+kbeUukS3Jg3SCCTgj+Tk01Ej+wEgZgAt9FwA\n/gYfdwIwI4ZPVaQo3NBaLVHVQnMtdnpPNKBb0xVU+zBRroyozoKm3YJD3xJ9PLYY\nfvzCiePP\n-----END CERTIFICATE-----",
           "format": "pem",
           "trust_lists": [
-            "uv"
+            "uv",
+            "aamva_dts"
           ]
         }
       ],
-      "signature": "MEUCIQDDv752Yr5sJNu8pGqiZilpww2KSv26qQWXtmzP9xRSHQIgQvMRTW/r1PxCr034FXewebRP1+3XAcHaAa4gcGEMJao="
+      "signature": "MEUCIQDPF587nxBf1rLQjQwWLRPaFmkMz94yEN0D8d9H9zHRSAIgTBEBQFlaktmDtwU98iStA9QsQa5ig/al6OapIcsz6qM="
     },
     {
       "issuer_id": "x509_aki:I0-hpnnb-Y53pVjpRENxe7Xvdc8",
@@ -275,6 +277,30 @@
         }
       ],
       "signature": "MEUCIEGetEH6As1B5Lr0SiDveLwkcdykUxN59Z08n4ey9g19AiEAomS+SS7HQ5hsBQFmN3jv9xG3WYz0Am7SrTx6PTM0xfs="
+    },
+    {
+      "issuer_id": "x509_aki:IGEp8MeXPB0ki5ELoevgTj5mAyE",
+      "entity_type": "government",
+      "entity_metadata": {
+        "country": "US",
+        "region": "MS"
+      },
+      "display": {
+        "name": "Mississippi Department of Public Safety"
+      },
+      "trust_scopes": [
+        "government_issued_id"
+      ],
+      "certificates": [
+        {
+          "data": "-----BEGIN CERTIFICATE-----\nMIIDCTCCAo6gAwIBAgIQav/MAoePC98TJ8fh+/ON7TAKBggqhkjOPQQDAzCBgDEL\nMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLU1TMTAwLgYDVQQKDCdNaXNzaXNzaXBw\naSBEZXBhcnRtZW50IG9mIFB1YmxpYyBTYWZldHkxLzAtBgNVBAMMJlVTLU1TIFBS\nT0QgSUFDQSBmb3IgTWlzc2lzc2lwcGkgV2FsbGV0MB4XDTI2MTExOTAwMDAwMFoX\nDTM1MTExODAwMDAwMFowgYAxCzAJBgNVBAYTAlVTMQ4wDAYDVQQIDAVVUy1NUzEw\nMC4GA1UECgwnTWlzc2lzc2lwcGkgRGVwYXJ0bWVudCBvZiBQdWJsaWMgU2FmZXR5\nMS8wLQYDVQQDDCZVUy1NUyBQUk9EIElBQ0EgZm9yIE1pc3Npc3NpcHBpIFdhbGxl\ndDB2MBAGByqGSM49AgEGBSuBBAAiA2IABMvddPfYqlwDOgRpIMmeVXiuqUjJoR03\nJzBJK6ZxnFhpLrp+oWGzR+h57RHdO2cWf2az21yz3PrqoCn+yaERfwukkQwoIgjy\ng8f/P8Dvv8JJwbcaZqoAfUIRLPjeAA/gnKOByjCBxzASBgNVHRMBAf8ECDAGAQH/\nAgEAMB0GA1UdDgQWBBQgYSnwx5c8HSSLkQuh6+BOPmYDITAOBgNVHQ8BAf8EBAMC\nAQYwYgYDVR0fBFswWTBXoFWgU4ZRaHR0cHM6Ly9tc3dhbGxldC5nb3ZhbGlkYXRl\nLnVzL3B1YmxpYy9pYWNhL3VzLW1zLXByb2QtaWFjYS1taXNzaXNzaXBwaS13YWxs\nZXQuY3JsMB4GA1UdEgQXMBWGE2h0dHBzOi8vZHBzLm1zLmdvdi8wCgYIKoZIzj0E\nAwMDaQAwZgIxAM+DlNQaB+8URhvA77pZJDnNBSifIaunPXrwgJn93LMh4ZKF+PHc\nfpw/MjS007wsowIxANNKPq8TprNjvXlPQlNW32UdhRMpEqTQIOsSA+Ah6EFlE0j8\nSAUp1pXEnNcsnvaudQ==\n-----END CERTIFICATE-----",
+          "format": "pem",
+          "trust_lists": [
+            "aamva_dts"
+          ]
+        }
+      ],
+      "signature": "MEYCIQDRQ8JBLXyne6qIFGg+8mrnLSLAqwKSy1SnFe2qA+XxUAIhAPDOlONfppC+Cd9VGjXMKVFzFAASffxxf/wg++Yz8liU"
     },
     {
       "issuer_id": "x509_aki:JkHD1SkBjqmWg4Z2gwJ8RxDI_vE",
@@ -481,11 +507,12 @@
           "data": "-----BEGIN CERTIFICATE-----\nMIIC/jCCAoWgAwIBAgIUFQrShkR49fol2YHvZwSjdNuK1f8wCgYIKoZIzj0EAwMw\nezELMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLUFSMTEwLwYDVQQKDChEZXBhcnRt\nZW50IG9mIEZpbmFuY2UgYW5kIEFkbWluaXN0cmF0aW9uMSkwJwYDVQQDDCBVUy1B\nUiBQUk9EIElBQ0EgZm9yIEFQUExFIFdhbGxldDAeFw0yNTA0MjMyMDAzMjVaFw0z\nNDA0MjIyMDAzMjVaMHsxCzAJBgNVBAYTAlVTMQ4wDAYDVQQIDAVVUy1BUjExMC8G\nA1UECgwoRGVwYXJ0bWVudCBvZiBGaW5hbmNlIGFuZCBBZG1pbmlzdHJhdGlvbjEp\nMCcGA1UEAwwgVVMtQVIgUFJPRCBJQUNBIGZvciBBUFBMRSBXYWxsZXQwdjAQBgcq\nhkjOPQIBBgUrgQQAIgNiAAS6r3rSOdTiXbynCHQQHI/04ontah3j7c9YHyUIVEIY\nVtnaHbZhTf7gOTPCGHm+EHbEUJIxd+GcTJLdSsUBhjPz5eLEmdbESHWuTA/jivAf\nGdl1brVu/m/x9ZpwTjByuFujgckwgcYwHQYDVR0OBBYEFE7OsC5uE9gGVdBHqt5k\nfWcMqGnyMA4GA1UdDwEB/wQEAwIBBjASBgNVHRMBAf8ECDAGAQH/AgEAMDIGA1Ud\nEgQrMCmGJ2h0dHBzOi8vd3d3LmRmYS5hcmthbnNhcy5nb3YvbW9iaWxlLWlkLzBN\nBgNVHR8ERjBEMEKgQKA+hjxodHRwOi8vbWRsLmRmYS5hcmthbnNhcy5nb3YvdXMt\nYXItcHJvZC1pYWNhLWFwcGxlLXdhbGxldC5jcmwwCgYIKoZIzj0EAwMDZwAwZAIw\ncU+3Fg2W0XjgF97t1dPrtqrllVgRQNwkxCMYBZy+zKhktv6/da2yyh31vLgeud9N\nAjAfr5PGWbxhjeqE+g7+TFOejGSxbkgfaRCmm8133kV+7Cdgwpi5EFDEIYJJDYOq\n+2Q=\n-----END CERTIFICATE-----",
           "format": "pem",
           "trust_lists": [
-            "uv"
+            "uv",
+            "aamva_dts"
           ]
         }
       ],
-      "signature": "MEYCIQD8tnXtRAJKIPR/uIAdOnYCtGeqT76f+93yKKZUSn4oewIhAN8C6SOimk/s6heCeJjxuLeMQE5nTdpEHIDSH4atsdxu"
+      "signature": "MEUCIQCdaDNUdGpPoRNuuphw1cH3EmyK0nNs/t14oqKijyJS2AIgdViHFlr+e+LjnzX7CuQu4IsBJcI3vnkQjn6UIxWiLys="
     },
     {
       "issuer_id": "x509_aki:VIrKSyI10Jko1k57Vq3hkmi_KFM",
@@ -739,11 +766,12 @@
           "data": "-----BEGIN CERTIFICATE-----\nMIIDATCCAoigAwIBAgIUE/H/bUuB4oVZD65I4wBDR35PKkkwCgYIKoZIzj0EAwMw\nfDELMAkGA1UEBhMCVVMxDjAMBgNVBAgMBVVTLUFSMTEwLwYDVQQKDChEZXBhcnRt\nZW50IG9mIEZpbmFuY2UgYW5kIEFkbWluaXN0cmF0aW9uMSowKAYDVQQDDCFVUy1B\nUiBQUk9EIElBQ0EgZm9yIEdPT0dMRSBXYWxsZXQwHhcNMjUwNDIzMjAwNDM0WhcN\nMzQwNDIyMjAwNDM0WjB8MQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVVMtQVIxMTAv\nBgNVBAoMKERlcGFydG1lbnQgb2YgRmluYW5jZSBhbmQgQWRtaW5pc3RyYXRpb24x\nKjAoBgNVBAMMIVVTLUFSIFBST0QgSUFDQSBmb3IgR09PR0xFIFdhbGxldDB2MBAG\nByqGSM49AgEGBSuBBAAiA2IABEwjws36bmiJjdbmz/805+G+8oiVURnZRdws7KOC\nqyRGT2Ix9u9xG8V08Y07x0+fOmS9OnZcafhfqKAUOee+AMv+/PDgINOdvIlRavz6\nk+QIVrirpspKsjKEKZ8r4TXQVKOByjCBxzAdBgNVHQ4EFgQUkxl5Ob5ci3mNRHKJ\nueLs9LsUkCEwDgYDVR0PAQH/BAQDAgEGMBIGA1UdEwEB/wQIMAYBAf8CAQAwMgYD\nVR0SBCswKYYnaHR0cHM6Ly93d3cuZGZhLmFya2Fuc2FzLmdvdi9tb2JpbGUtaWQv\nME4GA1UdHwRHMEUwQ6BBoD+GPWh0dHA6Ly9tZGwuZGZhLmFya2Fuc2FzLmdvdi91\ncy1hci1wcm9kLWlhY2EtZ29vZ2xlLXdhbGxldC5jcmwwCgYIKoZIzj0EAwMDZwAw\nZAIwNBdYTCAZxNb2LAl2OlyQVcXB8sLKvOP49O4DJ7R/IG1b6WAN5CshkZd0BCPI\nmV6EAjBEsJdZnAmWV0cIGxELPnCtl/npPYBFkx5MnKO7UYF7O44XZsqVIMIWmna2\n+Hy3a9I=\n-----END CERTIFICATE-----",
           "format": "pem",
           "trust_lists": [
-            "uv"
+            "uv",
+            "aamva_dts"
           ]
         }
       ],
-      "signature": "MEUCIHRjRHyoxZfnTT/yyMCn4HKG1hdcBDM1FkbG7DttfiRwAiEAn/ZNb+9XfaGHvlrbnHHkFtf8xCnsHwys5KOUvUoseow="
+      "signature": "MEYCIQCk/UGck6SfkZum3UwTyx7kJz0jywWG9HQICy3hXr6EKAIhAPZkzXfDR93tUenypsDGdawW03n3sGcCQUbxJVzK1tgx"
     },
     {
       "issuer_id": "x509_aki:lhS8613Z-7sCDp94X9MH5gn34U0",
