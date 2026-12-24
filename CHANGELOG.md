@@ -9,6 +9,15 @@ backfilled.
 
 ## [Unreleased]
 
+## [0.2.6] - 2026-12-23
+
+Registry data update; no library API or schema changes.
+
+### Added
+
+- Added an Iowa Department of Transportation issuer entry from the AAMVA DTS
+  trust list, including its signed record in the registry snapshot.
+
 ## [0.2.5] - 2026-12-08
 
 Registry and tooling update; no library API or schema changes.
@@ -156,7 +165,8 @@ First supported release of the 0.2.x schema and expanded JavaScript library.
 - Accidentally published before the breaking changes for the 0.2.x release line
   were complete. Deprecated on npm; use 0.2.1 or later.
 
-[Unreleased]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.5...dev
+[Unreleased]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.6...dev
+[0.2.6]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.5...0.2.6
 [0.2.5]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.4...0.2.5
 [0.2.4]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.3...0.2.4
 [0.2.3]: https://github.com/universal-verify/trusted-issuer-registry/compare/0.2.2...bfba24b371e8de7820d1229ed4e5e715d1946f2b
