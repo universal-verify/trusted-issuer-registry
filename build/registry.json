@@ -205,6 +205,30 @@
       "signature": "MEYCIQC59eEADbQGcjRiBZdVjYvXxTSFjvOOq6YQbFkBgBV3HgIhANkg2CNHRHHECMaPx/5cVFLqxm/UrjpJpN4RwmCyYw1l"
     },
     {
+      "issuer_id": "x509_aki:EwmsaGtgmvWNuarguwsMDt2ZCI8",
+      "entity_type": "government",
+      "entity_metadata": {
+        "country": "US",
+        "region": "IA"
+      },
+      "display": {
+        "name": "IA DOT"
+      },
+      "trust_scopes": [
+        "government_issued_id"
+      ],
+      "certificates": [
+        {
+          "data": "-----BEGIN CERTIFICATE-----\nMIIC8zCCApmgAwIBAgITKSRwehzEphOn3gAZONan99BoJzAKBggqhkjOPQQDAjB8\nMQ4wDAYDVQQIEwVVUy1JQTELMAkGA1UEBhMCVVMxDzANBgNVBAcTBkFua2VueTEP\nMA0GA1UEChMGSUEgRE9UMQwwCgYDVQQLEwNJTVAxLTArBgNVBAMTJElBIFByb2R1\nY3Rpb24gTW9iaWxlIENyZWRlbnRpYWwgUm9vdDAeFw0yNjExMTkwNzAwMDBaFw0z\nMTExMTkwNzAwMDBaMHwxDjAMBgNVBAgTBVVTLUlBMQswCQYDVQQGEwJVUzEPMA0G\nA1UEBxMGQW5rZW55MQ8wDQYDVQQKEwZJQSBET1QxDDAKBgNVBAsTA0lNUDEtMCsG\nA1UEAxMkSUEgUHJvZHVjdGlvbiBNb2JpbGUgQ3JlZGVudGlhbCBSb290MFkwEwYH\nKoZIzj0CAQYIKoZIzj0DAQcDQgAEqOouYsr3CfsMepB6zffcOtmVO9wYEP7ILHyF\n9HEuYAbdrRsD7qif51g0kjRrq+Lxfq0KcPskiKjr5RRWzZLMi6OB+TCB9jAOBgNV\nHQ8BAf8EBAMCAQYwEgYDVR0TAQH/BAgwBgEB/wIBADAdBgNVHQ4EFgQUEwmsaGtg\nmvWNuarguwsMDt2ZCI8wHwYDVR0SBBgwFoYUaHR0cHM6Ly9pb3dhZG90Lmdvdi8w\nfgYDVR0fBHcwdTBzoHGgb4ZtaHR0cHM6Ly9tdmRjb3JlLmlvd2Fkb3QuZ292L0lN\nUC9XZWJTZXJ2aWNlcy9Nb2JpbGVDcmVkZW50aWFsL1Jldm9jYXRpb25zLzU5MjU0\nMWM0MjZlNjQwMThhNmE3MmRlMTc3M2ZiODcwLmNybDAQBgkrBgEEAYPFIQEEAwEB\n/zAKBggqhkjOPQQDAgNIADBFAiBIRyBoBOAbEa0ZwLd0DFv7D1LTTax8oq/N8DcZ\nlMZitAIhAL6hVZO8V2mZt9wY5K9oh7JKACa6rewDagslxOaD68fP\n-----END CERTIFICATE-----",
+          "format": "pem",
+          "trust_lists": [
+            "aamva_dts"
+          ]
+        }
+      ],
+      "signature": "MEUCIQCJwUirsj6/w3+Fi0HeaG7qAk5QmO7mwAdvxOwxtXdHgAIgJzAldXesb/VctdqaF+t5AcJ/0J6idOgXR3rSbLkJebg="
+    },
+    {
       "issuer_id": "x509_aki:Gjv4xc68io-nxd-htquQiI5OM9w",
       "entity_type": "government",
       "entity_metadata": {
